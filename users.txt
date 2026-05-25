@@ -1,0 +1,8 @@
+# Arquivo de credenciais SADM
+# Formato: usuario:senha
+# Uma credencial por linha
+# Linhas começando com # são ignoradas
+
+admin:sadm2024
+perito:forense123
+visitor:1234
